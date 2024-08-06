@@ -278,14 +278,14 @@ Otto.playGesture(gesture);
 
 | Jest           | Açıklama    |
 |----------------|-------------|
-| OttoHappy      | Mutlu       |
-| OttoSuperHappy | Süper mutlu |
-| OttoSad        | Üzgün       |
-| OttoVictory    | Zafer       |
-| OttoAngry      | Kızgın      |
-| OttoSleeping   | Uyuyan      |
-| OttoFretful    | Endişeli    |
-| OttoLove       | Aşık        |
+| `OttoHappy`      | Mutlu       |
+| `OttoSuperHappy` | Süper mutlu |
+| `OttoSad`        | Üzgün       |
+| `OttoVictory`    | Zafer       |
+| `OttoAngry`      | Kızgın      |
+| `OttoSleeping`   | Uyuyan      |
+| `OttoFretful`    | Endişeli    |
+| `OttoLove`       | Aşık        |
 
 Gördüğünüz gibi, çok basit, ama yaptığı şey oldukça ileri düzeydedir.
 
@@ -297,11 +297,14 @@ OttoDIYLib, GPL Açık Kaynak lisansı şartlarına tabidir ve ücretsiz olarak 
 
 <a href="https://discord.gg/akif"><img src="https://images.squarespace-cdn.com/content/v1/5cd3e3917046805e4d6700e3/1560193788834-KYURUXVSZAIE4XX1ZB2F/ke17ZwdGBToddI8pDm48kK6MRMHcYvpidTm-7i2qDf_lfiSMXz2YNBs8ylwAJx2qLijIv1YpVq4N1RMuCCrb3iJz4vYg48fcPCuGX417dnbl3kVMtgxDPVlhqW83Mmu6GipAUbdvsXjVksOX7D692AoyyEsAbPHhHcQMU6bWQFI/join_discord_button_small.png" width="25%"></a>
 
-Tüm katkıda bulunanlarımıza büyük teşekkürler.
-@ahmetakifcetin @otto
-
-
 ![Katkıda Bulunma](./assets/katki.png)
+
+<p style="text-align: center;">
+  Tüm katkıda bulunanlarımıza büyük teşekkürler.<br>
+  <a href="https://github.com/ahmetakifcetin" target="_blank"><strong>@ahmetakifcetin</strong></a>&nbsp; 
+  <a href="https://github.com/otto" target="_blank"><strong>@otto</strong></a>
+</p>
+
 
 ## Nasıl Katkıda Bulunulur
 
@@ -314,4 +317,5 @@ Bu projeye katkıda bulunmak, büyük bir memnuniyetle karşılanır. Katkılar�
 Katkıda bulunmak için [temel olarak çatallama](https://help.github.com/tr/articles/fork-a-repo) yaparak, değişikliklerinizi taahhüt ederek ve [çekme istekleri](https://help.github.com/tr/articles/about-pull-requests) ile gönderebilirsiniz. Lütfen bir değişiklik günlüğü ve iletişim bilgilerinizi dosya başlığına eklemeyi unutmayın.
 
 Tüm katkılarınız için şimdiden teşekkürler!
+
 
