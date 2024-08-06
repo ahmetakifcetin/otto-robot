@@ -30,13 +30,13 @@ Hızlı kurulum için, bu kütüphaneyi Arduino Yöneticisinde `Otto DIYLib` ola
 
 | **Arduino Kartları**    | **Diğer Kartlar** |
 |-------------------------|-------------------|
-| Arduino Nano            | ESP8266           |
-| Arduino Uno             | ESP32             |
-| Arduino Micro           |                   |
-| Arduino Mega            |                   |
-| Arduino Mini            |                   |
-| Arduino Leonardo        |                   |
-| Arduino Nano Every      |                   |
+| `Arduino Nano`            | `ESP8266`         |
+| `Arduino Uno`             | `ESP32`           |
+| `Arduino Micro`           |                   |
+| `Arduino Mega`            |                   |
+| `Arduino Mini`            |                   |
+| `Arduino Leonardo`        |                   |
+| `Arduino Nano Every`      |                   |
 
 ![Yapi](./assets/yapi.png)
 
@@ -87,7 +87,7 @@ Bu, örneklerde AVR Arduino kartları için servo motorlar ve buzzer için varsa
 
 ### Başlatma
 
-Programı başlattığınızda, servo motor kalibrasyonunu kullanarak 'init' fonksiyonunun çağrılması gerekir.<br/>'home' fonksiyonu ile başlangıçta servo motorları ev konumlarına yerleştirmek en iyisidir. 
+Programı başlattığınızda, servo motor kalibrasyonunu kullanarak `init` fonksiyonunun çağrılması gerekir.<br/>`home` fonksiyonu ile başlangıçta servo motorları ev konumlarına yerleştirmek en iyisidir. 
 
 ```cpp
 void setup() {
@@ -113,7 +113,7 @@ Bu, 4 servo motorun kullanımını içeren ve osilasyon kütüphanesinin sinerji
 ## Kurulum
 
 1. [Otto-Library.zip Kütüphanesini İndirin](https://github.com/OttoDIY/OttoDIYLib/archive/master.zip).
-2. Arduino IDE'yi açın ve **Sketch > Include Library > Add .ZIP Library** yolunu izleyin. Açılır menüden "Add .ZIP Library" seçeneğini seçin.
+2. Arduino IDE`yi açın ve **Sketch > Include Library > Add .ZIP Library** yolunu izleyin. Açılır menüden "Add .ZIP Library" seçeneğini seçin.
 3. İndirdiğiniz .zip dosyasını bulun ve açın.
 4. Ana pencerede, alt kısımda kütüphanenin başarıyla yüklendiğini belirten bir mesaj göreceksiniz.
 5. Doğru şekilde yüklendiğini doğrulamak için **Sketch > Include Library** menüsüne gidin; kütüphaneyi menünün en altında göreceksiniz.
@@ -229,7 +229,7 @@ Yalnızca () içinde ne olduğunu değiştirerek, sesleri kolayca 19 farklı tan
 
 ##### Sing Fonksiyonu
 
-Aşağıdaki fonksiyonlarla Otto'nun çeşitli sesler çıkarmasını sağlayabilirsiniz:
+Aşağıdaki fonksiyonlarla Otto`nun çeşitli sesler çıkarmasını sağlayabilirsiniz:
 
 | **Fonksiyon**         | **Açıklama**               |
 |-----------------------|---------------------------|
@@ -253,9 +253,9 @@ Aşağıdaki fonksiyonlarla Otto'nun çeşitli sesler çıkarmasını sağlayabi
 | `S_fart2`             | İkinci osuruk sesi         |
 | `S_fart3`             | Üçüncü osuruk sesi         |
 
-Her bir fonksiyonu kullanarak Otto'nun farklı sesler çıkarmasını sağlayabilirsiniz.
+Her bir fonksiyonu kullanarak Otto`nun farklı sesler çıkarmasını sağlayabilirsiniz.
 
-Otto, 'sing' işleviyle birçok ses çıkarabilir:
+Otto, `sing` işleviyle birçok ses çıkarabilir:
 ```cpp
 Otto._tone(10, 3, 1);
 ```
