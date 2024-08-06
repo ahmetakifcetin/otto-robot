@@ -11,48 +11,50 @@ Bu depo, Arduino uyumlu kartlar için ana Otto DIY robot kütüphanelerini içer
 
 ![Kurulum](./assets/kurulum.png)
 
-## Kurulum:
+## Kurulum
 
-1. [Otto-Library.zip Kütüphanesini İndirin](https://github.com/OttoDIY/OttoDIYLib/archive/master.zip)
-2. Arduino IDE'yi açın ve Sketch > Include Library > Add .ZIP Library'ye gidin. Açılır listede en üstte, "Add .ZIP Library" seçeneğini seçin.
-3. İndirdiğiniz .zip dosyasının konumuna gidin ve açın.
-4. Ana pencerede, alt kısımda bir mesaj görürsünüz, bu mesajın yüklendiğini belirtir.
-5. Doğru bir şekilde yüklendiğini doğrulamak için, Sketch > Include Library menüsüne gidin. Artık kütüphaneyi açılır menünün en altında görmelisiniz.
+1. [Otto-Library.zip Kütüphanesini İndirin](https://github.com/OttoDIY/OttoDIYLib/archive/master.zip).
+2. Arduino IDE'yi açın ve **Sketch > Include Library > Add .ZIP Library** yolunu izleyin. Açılır menüden "Add .ZIP Library" seçeneğini seçin.
+3. İndirdiğiniz .zip dosyasını bulun ve açın.
+4. Ana pencerede, alt kısımda kütüphanenin başarıyla yüklendiğini belirten bir mesaj göreceksiniz.
+5. Doğru şekilde yüklendiğini doğrulamak için **Sketch > Include Library** menüsüne gidin; kütüphaneyi menünün en altında göreceksiniz.
 
+Artık Otto örnek kodlarını kullanmaya hazırsınız! Ayrıntılar için **File > Examples > OttoDIYLib** menüsüne bakabilirsiniz veya kütüphaneleri başka yollarla yüklemek için [bu bağlantıyı](https://www.arduino.cc/en/Guide/Libraries) ziyaret edebilirsiniz.
 
-Bu, Otto örnek kodlarını kullanmaya hazır demektir! Ayrıntılar için File > Examples > OttoDIYLib'e bakın veya kütüphaneleri başka nasıl yükleyebileceğinizi görmek için bu linke gidin.
-
-[Kütüphane hakkında daha fazla bilgi edinmek için bu adresi ziyaret edin.](https://www.arduino.cc/en/Guide/Libraries)
-
-Hızlı kurulum için bu kütüphaneyi Arduino Yöneticisinde `Otto DIYLib` olarak bulabilirsiniz (uyumsuz kütüphaneleri kullanmayın).
+Hızlı kurulum için, bu kütüphaneyi Arduino Yöneticisinde `Otto DIYLib` olarak bulabilirsiniz (uyumsuz kütüphaneleri kullanmamaya dikkat edin).
 
 ![Uyumluluk](./assets/uyumluluk.png)
 
 ## Uyumlu Donanım Kartları
 
-- Arduino Nano
-- Arduino Uno
-- Arduino Micro
-- Arduino Mega
-- Arduino Mini
-- Arduino Leonardo
-- Arduino Nano Every
-- ESP8266
-- ESP32
+
+| **Arduino Kartları**    | **Diğer Kartlar** |
+|-------------------------|-------------------|
+| Arduino Nano            | ESP8266           |
+| Arduino Uno             | ESP32             |
+| Arduino Micro           |                   |
+| Arduino Mega            |                   |
+| Arduino Mini            |                   |
+| Arduino Leonardo        |                   |
+| Arduino Nano Every      |                   |
 
 ![Yapi](./assets/yapi.png)
 
 ## Yapı
 
-4 motorlu bacakları olan Otto gibi herhangi bir ikiayaklı robot için temel kütüphaneler.
+Otto gibi 4 motorlu bacakları olan ikiayaklı robotlar için temel kütüphaneler:
 
-* `Otto.h` ve `Otto.cpp` tüm ana işlevleri içerir
-* `Otto_gestures.h` tüm jest işlevlerini içerir
-* `Otto_mouths.h` tüm ağız işlevlerini içerir
-* `Otto_sounds.h` tüm ses işlevlerini içerir
-* `Otto_matrix.h` tüm matrix işlevlerini içerir
-* `Oscillator.h` servo motorların "düzgün" hareketi için ana algoritmadır
-* `SerialCommand.c` Yazılım seri iletişim için Bluetooth iletişimi içindir
+| **Kütüphane**         | **İşlevi**                                                     |
+|-----------------------|----------------------------------------------------------------|
+| `Otto.h` & `Otto.cpp` | Tüm ana işlevleri içerir                                       |
+| `Otto_gestures.h`     | Tüm jest işlevlerini içerir                                    |
+| `Otto_mouths.h`       | Tüm ağız işlevlerini içerir                                    |
+| `Otto_sounds.h`       | Tüm ses işlevlerini içerir                                     |
+| `Otto_matrix.h`       | Tüm matrix (led matris) işlevlerini içerir                     |
+| `Oscillator.h`        | Servo motorların "düzgün" hareketi için ana algoritmayı içerir |
+| `SerialCommand.c`     | Yazılım seri iletişim için Bluetooth iletişimi içerir          |
+
+Bu kütüphaneler, Otto robotunun tüm temel işlevlerini yerine getirmesini sağlar.
 
 ![Kutuphane](./assets/kutuphane.png)
 
@@ -108,15 +110,17 @@ Kütüphanede birçok önceden yapılandırılmış hareket bulunmaktadır:
 Bu, 4 servo motorun kullanımını içeren ve osilasyon kütüphanesinin sinerjik olarak bir araya geldiği ve düzgün hareketlerle birleştiği eylemlerdir. pratensis `()` içindeki değerleri değiştirerek hareketin hızını, yönünü ve büyüklüğünü değiştirebilirsiniz.
 
 
-#### Yürüme fonksiyonu
+## Kurulum
 
-```cpp
-Otto.walk(steps, time, dir);
-```
-- `steps`o hareketin kaç kez tekrarlanacağıdır, ek kodlama veya ek satırlar eklemeye gerek yoktur.
-- `time` (aşağıda `T` olarak belirtilmiştir) milisaniye cinsinden hareketin süresidir. Daha yüksek bir zaman değeri, hareketin daha yavaş olmasını sağlar, 500 ila 3000 arasında değerleri deneyin.
-- `dir` yönü belirler: `1` ileri veya `-1` geri 
+1. [Otto-Library.zip Kütüphanesini İndirin](https://github.com/OttoDIY/OttoDIYLib/archive/master.zip).
+2. Arduino IDE'yi açın ve **Sketch > Include Library > Add .ZIP Library** yolunu izleyin. Açılır menüden "Add .ZIP Library" seçeneğini seçin.
+3. İndirdiğiniz .zip dosyasını bulun ve açın.
+4. Ana pencerede, alt kısımda kütüphanenin başarıyla yüklendiğini belirten bir mesaj göreceksiniz.
+5. Doğru şekilde yüklendiğini doğrulamak için **Sketch > Include Library** menüsüne gidin; kütüphaneyi menünün en altında göreceksiniz.
 
+Artık Otto örnek kodlarını kullanmaya hazırsınız! Ayrıntılar için **File > Examples > OttoDIYLib** menüsüne bakabilirsiniz veya kütüphaneleri başka yollarla yüklemek için [bu bağlantıyı](https://www.arduino.cc/en/Guide/Libraries) ziyaret edebilirsiniz.
+
+Hızlı kurulum için, bu kütüphaneyi Arduino Yöneticisinde `Otto DIYLib` olarak bulabilirsiniz (uyumsuz kütüphaneleri kullanmamaya dikkat edin).
 
 ![Ornekler](./assets/ornekler.png)
 
@@ -218,30 +222,38 @@ Otto.ascendingTurn(steps, T, h);
 
 ### Sesler:
 
-```
+```cpp
 Otto.sing(songName);
 ```
 Yalnızca () içinde ne olduğunu değiştirerek, sesleri kolayca 19 farklı taneyle değiştirebiliriz.Kopyalayıp yapıştırarak yeni bir satıra yapıştırarak sesleri istediğiniz kadar yapabilirsiniz.
-##### Sing Fonksiyonu():
-- S_connection
-- S_disconnection
-- S_buttonPushed
-- S_mode1
-- S_mode2
-- S_mode3
-- S_surprise
-- S_OhOoh
-- S_OhOoh2
-- S_cuddly
-- S_sleeping
-- S_happy
-- S_superHappy
-- S_happy_short
-- S_sad
-- S_confused
-- S_fart1
-- S_fart2
-- S_fart3
+
+##### Sing Fonksiyonu
+
+Aşağıdaki fonksiyonlarla Otto'nun çeşitli sesler çıkarmasını sağlayabilirsiniz:
+
+| **Fonksiyon**         | **Açıklama**               |
+|-----------------------|---------------------------|
+| `S_connection`        | Bağlantı sesi              |
+| `S_disconnection`     | Bağlantı kesilme sesi      |
+| `S_buttonPushed`      | Düğme basıldığında çalar   |
+| `S_mode1`             | Mod 1 sesi                 |
+| `S_mode2`             | Mod 2 sesi                 |
+| `S_mode3`             | Mod 3 sesi                 |
+| `S_surprise`          | Sürpriz sesi               |
+| `S_OhOoh`             | "Oh Ooh" sesi              |
+| `S_OhOoh2`            | İkinci "Oh Ooh" sesi       |
+| `S_cuddly`            | Kucaklaşma sesi            |
+| `S_sleeping`          | Uyuma sesi                 |
+| `S_happy`             | Mutlu sesi                 |
+| `S_superHappy`        | Süper mutlu sesi           |
+| `S_happy_short`       | Kısa mutlu sesi            |
+| `S_sad`               | Üzgün sesi                 |
+| `S_confused`          | Kafası karışmış sesi       |
+| `S_fart1`             | İlk osuruk sesi            |
+| `S_fart2`             | İkinci osuruk sesi         |
+| `S_fart3`             | Üçüncü osuruk sesi         |
+
+Her bir fonksiyonu kullanarak Otto'nun farklı sesler çıkarmasını sağlayabilirsiniz.
 
 Otto, 'sing' işleviyle birçok ses çıkarabilir:
 ```cpp
@@ -256,26 +268,24 @@ Otto.bendTones (100, 200, 1.04, 10, 10);
 
 ![Jestler](./assets/jestler.png)
 
-### Jestler:
-Son olarak, favorimiz, Bu, önceki iki işlevin bir kombinasyonu olan şarkı + yürüyüşü öğrendiğimiz.<br>
-Amacı, aynı anda sesleri ve hareketleri birleştirerek duyguları ifade etmektir ve eğer LED matrisiniz varsa, onları robot ağzında gösterebilirsiniz!
+### Jestler
+
+Son olarak, Otto'nun favori özelliği olan jestleri öğreniyoruz. Jestler, şarkı ve yürüyüş gibi işlevlerin bir kombinasyonudur ve Otto'nun duygularını ifade etmek için kullanılır. Eğer bir LED matris ekranınız varsa, bu jestler robotun ağzında gösterilebilir.
 
 ```cpp
 Otto.playGesture(gesture);
 ```
-- `Otto.playGesture(OttoHappy);`
-- `Otto.playGesture(OttoSuperHappy);`
-- `Otto.playGesture(OttoSad);`
-- `Otto.playGesture(OttoVictory);`
-- `Otto.playGesture(OttoAngry);`
-- `Otto.playGesture(OttoSleeping);`
-- `Otto.playGesture(OttoFretful);`
-- `Otto.playGesture(OttoLove);`
-- `Otto.playGesture(OttoConfused);`
-- `Otto.playGesture(OttoFart);`
-- `Otto.playGesture(OttoWave);`
-- `Otto.playGesture(OttoMagic);`
-- `Otto.playGesture(OttoFail);`
+
+| Jest           | Açıklama    |
+|----------------|-------------|
+| OttoHappy      | Mutlu       |
+| OttoSuperHappy | Süper mutlu |
+| OttoSad        | Üzgün       |
+| OttoVictory    | Zafer       |
+| OttoAngry      | Kızgın      |
+| OttoSleeping   | Uyuyan      |
+| OttoFretful    | Endişeli    |
+| OttoLove       | Aşık        |
 
 Gördüğünüz gibi, çok basit, ama yaptığı şey oldukça ileri düzeydedir.
 
@@ -285,20 +295,23 @@ Gördüğünüz gibi, çok basit, ama yaptığı şey oldukça ileri düzeydedir
 
 OttoDIYLib, GPL Açık Kaynak lisansı şartlarına tabidir ve ücretsiz olarak sunulmaktadır.
 
-<a href="https://discord.gg/felicio"><img src="https://images.squarespace-cdn.com/content/v1/5cd3e3917046805e4d6700e3/1560193788834-KYURUXVSZAIE4XX1ZB2F/ke17ZwdGBToddI8pDm48kK6MRMHcYvpidTm-7i2qDf_lfiSMXz2YNBs8ylwAJx2qLijIv1YpVq4N1RMuCCrb3iJz4vYg48fcPCuGX417dnbl3kVMtgxDPVlhqW83Mmu6GipAUbdvsXjVksOX7D692AoyyEsAbPHhHcQMU6bWQFI/join_discord_button_small.png" width="25%"></a>
+<a href="https://discord.gg/akif"><img src="https://images.squarespace-cdn.com/content/v1/5cd3e3917046805e4d6700e3/1560193788834-KYURUXVSZAIE4XX1ZB2F/ke17ZwdGBToddI8pDm48kK6MRMHcYvpidTm-7i2qDf_lfiSMXz2YNBs8ylwAJx2qLijIv1YpVq4N1RMuCCrb3iJz4vYg48fcPCuGX417dnbl3kVMtgxDPVlhqW83Mmu6GipAUbdvsXjVksOX7D692AoyyEsAbPHhHcQMU6bWQFI/join_discord_button_small.png" width="25%"></a>
 
 Tüm katkıda bulunanlarımıza büyük teşekkürler.
-@otto
+@ahmetakifcetin @otto
 
 
-![Katkida Bulunma](./assets/katki.png)
+![Katkıda Bulunma](./assets/katki.png)
 
-## Nasıl Katkıda Bulunulur:
-Bu yazılıma katkıda bulunmak sıcak bir şekilde karşılanır. Bu projeye katkıda bulunabileceğiniz 3 yol vardır:
+## Nasıl Katkıda Bulunulur
 
-1. Bir sorun bulup test edin ve ardından bir sorun yayınlayın.
-2. Sorunları veya diğer hataları çözmemize yardımcı olun.
-3. Kodu iyileştirin.
-Bunu [temel olarak çatalla](https://help.github.com/tr/articles/fork-a-repo),, değişiklikleri taahhüt ederek ve [çekme istekleri](https://help.github.com/tr/articles/about-pull-requests) ile yapabilirsiniz. Lütfen bir değişiklik günlüğü ve iletişim bilgilerinizi dosya başlığına ekleyin.
+Bu projeye katkıda bulunmak, büyük bir memnuniyetle karşılanır. Katkılarınızı sağlamak için şu adımları takip edebilirsiniz:
 
-Katkılarınız için şimdiden teşekkürler. 
+1. **Sorunları Belirleyin ve Test Edin**: Bir hata veya sorun bulursanız, önce testi gerçekleştirin ve ardından bir sorun raporu oluşturun.
+2. **Hataları Çözün**: Sorunları veya diğer hataları çözmenize yardımcı olun ve çözümünüzü paylaşın.
+3. **Kodu İyileştirin**: Kodun kalitesini artırmak için iyileştirmeler yapın ve bunları projeye dahil edin.
+
+Katkıda bulunmak için [temel olarak çatallama](https://help.github.com/tr/articles/fork-a-repo) yaparak, değişikliklerinizi taahhüt ederek ve [çekme istekleri](https://help.github.com/tr/articles/about-pull-requests) ile gönderebilirsiniz. Lütfen bir değişiklik günlüğü ve iletişim bilgilerinizi dosya başlığına eklemeyi unutmayın.
+
+Tüm katkılarınız için şimdiden teşekkürler!
+
