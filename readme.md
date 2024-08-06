@@ -1,4 +1,4 @@
-
+![Banner](./assets/banner.png)
 
 # Otto DIY Robot Arduino Kütüphanesi
 
@@ -8,6 +8,8 @@
 Bu depo, Arduino uyumlu kartlar için ana Otto DIY robot kütüphanelerini içerir. [Otto DIY robot](https://www.ottodiy.com/)
 
 :star: Bana GitHub'da yıldız verin, bu bana yardımcı olur!
+
+![Kurulum](./assets/kurulum.png)
 
 ## Kurulum:
 
@@ -24,6 +26,8 @@ Bu, Otto örnek kodlarını kullanmaya hazır demektir! Ayrıntılar için File 
 
 Hızlı kurulum için bu kütüphaneyi Arduino Yöneticisinde `Otto DIYLib` olarak bulabilirsiniz (uyumsuz kütüphaneleri kullanmayın).
 
+![Uyumluluk](./assets/uyumluluk.png)
+
 ## Uyumlu Donanım Kartları
 
 - Arduino Nano
@@ -35,6 +39,8 @@ Hızlı kurulum için bu kütüphaneyi Arduino Yöneticisinde `Otto DIYLib` olar
 - Arduino Nano Every
 - ESP8266
 - ESP32
+
+![Yapi](./assets/yapi.png)
 
 ## Yapı
 
@@ -48,12 +54,17 @@ Hızlı kurulum için bu kütüphaneyi Arduino Yöneticisinde `Otto DIYLib` olar
 * `Oscillator.h` servo motorların "düzgün" hareketi için ana algoritmadır
 * `SerialCommand.c` Yazılım seri iletişim için Bluetooth iletişimi içindir
 
+![Kutuphane](./assets/kutuphane.png)
+
+
 ### Kütüphane Ekleme
 
 ```cpp
-#include <Otto.h>
+#include <Otto.h>-
 Otto Otto;
 ```
+
+![Devre](./assets/devre.png)
 
 ### Pin Tanımları
 
@@ -69,6 +80,9 @@ Bu, örneklerde AVR Arduino kartları için servo motorlar ve buzzer için varsa
 #define trig 8 //hc-sr signal pin
 ```
 
+![Baslatma](./assets/baslatma.png)
+
+
 ### Başlatma
 
 Programı başlattığınızda, servo motor kalibrasyonunu kullanarak 'init' fonksiyonunun çağrılması gerekir.<br/>'home' fonksiyonu ile başlangıçta servo motorları ev konumlarına yerleştirmek en iyisidir. 
@@ -81,11 +95,18 @@ void setup() {
 ```
 `home()` fonksiyonu, servoları merkez pozisyonuna hareket ettirir, Otto nötr pozisyonda durur.
 
+<p align="center">
+  <a href="https://www.github.com/ahmetakifcetin/" target="_blank" rel="noreferrer"><img src="./assets/fonksiyonlar.png" alt="my banner"></a>
+</p>
+
 ## Ön Tanımlı Fonksiyonlar:
 Kütüphanede birçok önceden yapılandırılmış hareket bulunmaktadır:
 
+![Hareketler](./assets/hareketler.png)
+
 ### Hareketler:
 Bu, 4 servo motorun kullanımını içeren ve osilasyon kütüphanesinin sinerjik olarak bir araya geldiği ve düzgün hareketlerle birleştiği eylemlerdir. pratensis `()` içindeki değerleri değiştirerek hareketin hızını, yönünü ve büyüklüğünü değiştirebilirsiniz.
+
 
 #### Yürüme fonksiyonu
 
@@ -95,6 +116,11 @@ Otto.walk(steps, time, dir);
 - `steps`o hareketin kaç kez tekrarlanacağıdır, ek kodlama veya ek satırlar eklemeye gerek yoktur.
 - `time` (aşağıda `T` olarak belirtilmiştir) milisaniye cinsinden hareketin süresidir. Daha yüksek bir zaman değeri, hareketin daha yavaş olmasını sağlar, 500 ila 3000 arasında değerleri deneyin.
 - `dir` yönü belirler: `1` ileri veya `-1` geri 
+
+
+![Ornekler](./assets/ornekler.png)
+
+
 
 ##### Örnek:
 ```cpp
@@ -125,6 +151,7 @@ Otto.jump(steps, T);
 ```
 (adım sayısı yukarı, T) burada bir dir parametresi yoktur, Otto gerçekten zıplamaz ;P
 
+![Danslar](./assets/danslar.png)
 
 ### Danslar:
 
@@ -187,6 +214,7 @@ Otto.ascendingTurn(steps, T, h);
 ```
 `h`: 5 ile 15 arasında değiştirebilirsiniz
 
+![Sesler](./assets/sesler.png)
 
 ### Sesler:
 
@@ -226,6 +254,8 @@ Otto.bendTones (100, 200, 1.04, 10, 10);
 ```
 (başlangıçFrekansı, sonFrekans, oran, notSüresi, sessizSüre)
 
+![Jestler](./assets/jestler.png)
+
 ### Jestler:
 Son olarak, favorimiz, Bu, önceki iki işlevin bir kombinasyonu olan şarkı + yürüyüşü öğrendiğimiz.<br>
 Amacı, aynı anda sesleri ve hareketleri birleştirerek duyguları ifade etmektir ve eğer LED matrisiniz varsa, onları robot ağzında gösterebilirsiniz!
@@ -249,6 +279,8 @@ Otto.playGesture(gesture);
 
 Gördüğünüz gibi, çok basit, ama yaptığı şey oldukça ileri düzeydedir.
 
+![Lisans](./assets/lisans.png)
+
 ## Lisans
 
 OttoDIYLib, GPL Açık Kaynak lisansı şartlarına tabidir ve ücretsiz olarak sunulmaktadır.
@@ -257,6 +289,9 @@ OttoDIYLib, GPL Açık Kaynak lisansı şartlarına tabidir ve ücretsiz olarak 
 
 Tüm katkıda bulunanlarımıza büyük teşekkürler.
 @otto
+
+
+![Katkida Bulunma](./assets/katki.png)
 
 ## Nasıl Katkıda Bulunulur:
 Bu yazılıma katkıda bulunmak sıcak bir şekilde karşılanır. Bu projeye katkıda bulunabileceğiniz 3 yol vardır:
