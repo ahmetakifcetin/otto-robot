@@ -78,7 +78,7 @@ Bu, örneklerde AVR Arduino kartları için servo motorlar ve buzzer için varsa
 #define LeftFoot 4 // Sol ayak pin
 #define RightFoot 5 // sag ayak pin
 #define Buzzer 13 //buzzer pin
-#define echo 9 //hc-sr signaş pin
+#define echo 9 //hc-sr signal pin
 #define trig 8 //hc-sr signal pin
 ```
 
